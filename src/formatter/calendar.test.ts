@@ -5,7 +5,7 @@ describe("calendar formatter", () => {
     const lines = generateMonthlyCard(11, 2026);
 
     // Filing address (single-digit month, no leading zero)
-    expect(lines[0]).toBe("S26•11");
+    expect(lines[0]).toBe("S26·11");
 
     // Day headers
     expect(lines[1]).toBe(" S  M  T  W  T  F  S");
@@ -31,7 +31,7 @@ describe("calendar formatter", () => {
   it("handles February 2024 (leap year, 29 days)", () => {
     const lines = generateMonthlyCard(2, 2024);
 
-    expect(lines[0]).toBe("S24•2");
+    expect(lines[0]).toBe("S24·2");
     expect(lines[1]).toBe(" S  M  T  W  T  F  S");
 
     // Count days
@@ -48,7 +48,7 @@ describe("calendar formatter", () => {
   it("generates January 2026 (31 days)", () => {
     const lines = generateMonthlyCard(1, 2026);
 
-    expect(lines[0]).toBe("S26•1");
+    expect(lines[0]).toBe("S26·1");
     expect(lines[1]).toBe(" S  M  T  W  T  F  S");
 
     let dayCount = 0;
@@ -64,7 +64,7 @@ describe("calendar formatter", () => {
   it("generates April 2026 (30 days)", () => {
     const lines = generateMonthlyCard(4, 2026);
 
-    expect(lines[0]).toBe("S26•4");
+    expect(lines[0]).toBe("S26·4");
 
     let dayCount = 0;
     for (let i = 2; i < 9; i++) {
@@ -78,7 +78,7 @@ describe("calendar formatter", () => {
 
   it("has no leading zeros for single-digit months", () => {
     const lines = generateMonthlyCard(3, 2026);
-    expect(lines[0]).toBe("S26•3"); // Not "S26•03"
+    expect(lines[0]).toBe("S26·3"); // Not "S26·03"
   });
 
   it("has correct day of week headers", () => {

@@ -24,9 +24,9 @@ export function generateMonthlyCard(
   const width = config.width;
   const height = config.height;
 
-  // Filing address: SYY•MM
+  // Filing address: SYY·MM
   const yy = String(year).slice(-2);
-  lines.push(`S${yy}•${month}\n`);
+  lines.push(`S${yy}·${month}\n`);
 
   // Day of week headers
   lines.push("  S   M   T   W   T   F   S");
